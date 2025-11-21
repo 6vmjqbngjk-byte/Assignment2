@@ -1,0 +1,12 @@
+Assignment2 
+
+1)fork() create a new process ,now we have(Child, parent) . Child has the pid =0 ,amd parent has a positive number and in the program prints a message to show who is the parent and who is the child.
+ 
+2)linker job is linking many compiled files in one program and we can put a function in one of them 
+and make the caller on another one and link them to call it .
+
+3) loader job is prepares the program to run as it puts the program into memory snd load libraries 
+it needs and start the program and (ldd) used to shoe libraries
+
+4)if we change file and complie the output will change and final program will cahnge sfter using the linker
+
